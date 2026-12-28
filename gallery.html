@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery | NVCES</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #101010; color: white; }
+header { background: #080808; padding: 30px; text-align: center; border-bottom: 3px solid #c9a227; }
+h1, h2 { color: #d6b343; }
+nav { background: #191919; padding: 15px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 10px; }
+nav a:hover { color: #d6b343; }
+main { max-width: 1000px; margin: auto; padding: 30px 20px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.photo {
+  min-height: 180px;
+  background: #202020;
+  border: 1px solid #a88724;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6b343;
+  text-align: center;
+  padding: 20px;
+}
+footer { text-align: center; padding: 25px; background: #080808; color: #bbb; margin-top: 40px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Photo Gallery</h1>
+<p>NVCES & Team Rowdy Storm Team</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="search-rescue.html">Search & Rescue</a>
+<a href="emergency-services.html">Emergency Services</a>
+<a href="storm-team.html">Storm Team</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+<main>
+<h2>Our Gallery</h2>
+<p>Photos from our projects, activities, equipment, and weather observation.</p>
+<div class="gallery">
+<div class="photo">Search & Rescue Photos</div>
+<div class="photo">Emergency Services</div>
+<div class="photo">Storm Observation</div>
+<div class="photo">Team Rowdy Storm Team</div>
+<div class="photo">Community Projects</div>
+<div class="photo">Equipment & Vehicles</div>
+</div>
+</main>
+<footer>
+<p>NVCES | Northern California Volunteer Emergency Services</p>
+<p>Independent volunteer project.</p>
+</footer>
+</body>
+</html>
